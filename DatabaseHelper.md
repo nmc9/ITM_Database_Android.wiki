@@ -50,8 +50,7 @@ The name of the local database
 ### VERSION
 An int representing the version number. Increment when making changes to database
 
-##Constructor
-The constructor the build the database class object
+## Constructor
 ```
 public Database(Context context) {
         super(context, REMOTE_DATABASE_LINK, DATABASE_NAME, null, VERSION);
