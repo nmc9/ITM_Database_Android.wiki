@@ -19,3 +19,10 @@ createtable.put(ClassTable.COL_ID,INTEGER,PRIMARY_KEY,AUTO_INCREMENT);
 ## get
 Returns the CreateTable object as a string that can be used to build the database table.
 
+## addIfNotExistsTag:
+add the IF NOT EXISTS tag
+off by default
+
+## removeIfNotExistsTag:
+removed the IF NOT EXISTS tag
+off by default
