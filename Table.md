@@ -117,8 +117,9 @@ boolean to determine if this table should be included in server sync down.
   
 ### sync_up_condition:
 Sets which conditions to apply when running the sync. Any records that match the condition will be synced up
-#### Options (SYNC_ALL, SYNC_NONE)
-SYNC_ALL will add every record in table to sync up list;
+##### Options (SYNC_ALL, SYNC_NONE)
+SYNC_ALL will add every record in table to sync up list
+
 SYNC_NONE will not include any
 
 ### table_name:
