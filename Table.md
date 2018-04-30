@@ -5,7 +5,8 @@ The [CreateTable](https://github.com/nmc9/ITM_Database_Android/wiki/CreateTable)
 
 
 ## Example 
-```public class UsersTable extends TableHelper {
+```
+public class UsersTable extends TableHelper {
 
     //Name of the table It should match the server table's name
     public static final String TABLE_NAME = "users";
