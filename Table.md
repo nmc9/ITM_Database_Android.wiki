@@ -124,10 +124,10 @@ SYNC_NONE will not include any
 ### table_name:
 Returns the name of the table
 
-###id_column
+### id_column
 Returns the id column of the table
 
-###fields
+### fields
 Returns list of columns that make up the table
 
 ### CREATE_TABLE
